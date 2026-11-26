@@ -7,4 +7,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0619-biggest-single-number](https://github.com/akshitgawade/LC-Solves/tree/main/0619-biggest-single-number/) | Easy |
+| [1729-find-followers-count](https://github.com/akshitgawade/LC-Solves/tree/main/1729-find-followers-count/) | Easy |
 <!---LeetCode Topics End-->
