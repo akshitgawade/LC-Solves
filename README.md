@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0596-classes-with-at-least-5-students](https://github.com/akshitgawade/LC-Solves/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0619-biggest-single-number](https://github.com/akshitgawade/LC-Solves/tree/main/0619-biggest-single-number/) | Easy |
 | [1729-find-followers-count](https://github.com/akshitgawade/LC-Solves/tree/main/1729-find-followers-count/) | Easy |
 <!---LeetCode Topics End-->
