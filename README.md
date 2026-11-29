@@ -8,5 +8,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0596-classes-with-at-least-5-students](https://github.com/akshitgawade/LC-Solves/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0619-biggest-single-number](https://github.com/akshitgawade/LC-Solves/tree/main/0619-biggest-single-number/) | Easy |
+| [1070-product-sales-analysis-iii](https://github.com/akshitgawade/LC-Solves/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1729-find-followers-count](https://github.com/akshitgawade/LC-Solves/tree/main/1729-find-followers-count/) | Easy |
 <!---LeetCode Topics End-->
