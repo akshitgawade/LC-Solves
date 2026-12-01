@@ -11,4 +11,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1070-product-sales-analysis-iii](https://github.com/akshitgawade/LC-Solves/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/akshitgawade/LC-Solves/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 | [1729-find-followers-count](https://github.com/akshitgawade/LC-Solves/tree/main/1729-find-followers-count/) | Easy |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/akshitgawade/LC-Solves/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
 <!---LeetCode Topics End-->
