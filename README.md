@@ -25,4 +25,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2413-smallest-even-multiple](https://github.com/akshitgawade/LC-Solves/tree/main/2413-smallest-even-multiple/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/akshitgawade/LC-Solves/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/akshitgawade/LC-Solves/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/akshitgawade/LC-Solves/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 <!---LeetCode Topics End-->
