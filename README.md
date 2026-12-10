@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/akshitgawade/LC-Solves/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshitgawade/LC-Solves/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshitgawade/LC-Solves/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## String
@@ -40,4 +41,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshitgawade/LC-Solves/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/akshitgawade/LC-Solves/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
