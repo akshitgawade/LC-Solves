@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0709-to-lower-case](https://github.com/akshitgawade/LC-Solves/tree/main/0709-to-lower-case/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshitgawade/LC-Solves/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshitgawade/LC-Solves/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Simulation
