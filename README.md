@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2235-add-two-integers](https://github.com/akshitgawade/LC-Solves/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/akshitgawade/LC-Solves/tree/main/2413-smallest-even-multiple/) | Easy |
+| [2769-find-the-maximum-achievable-number](https://github.com/akshitgawade/LC-Solves/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshitgawade/LC-Solves/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
