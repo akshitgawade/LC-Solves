@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
 | [2235-add-two-integers](https://github.com/akshitgawade/LC-Solves/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/akshitgawade/LC-Solves/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/akshitgawade/LC-Solves/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
@@ -31,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/akshitgawade/LC-Solves/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshitgawade/LC-Solves/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1929-concatenation-of-array](https://github.com/akshitgawade/LC-Solves/tree/main/1929-concatenation-of-array/) | Easy |
@@ -59,4 +61,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshitgawade/LC-Solves/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
+## Zero-Sum Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
 <!---LeetCode Topics End-->
