@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/akshitgawade/LC-Solves/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2235-add-two-integers](https://github.com/akshitgawade/LC-Solves/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/akshitgawade/LC-Solves/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/akshitgawade/LC-Solves/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
@@ -43,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0709-to-lower-case](https://github.com/akshitgawade/LC-Solves/tree/main/0709-to-lower-case/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshitgawade/LC-Solves/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/akshitgawade/LC-Solves/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshitgawade/LC-Solves/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
