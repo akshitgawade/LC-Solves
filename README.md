@@ -90,4 +90,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1025-divisor-game](https://github.com/akshitgawade/LC-Solves/tree/main/1025-divisor-game/) | Easy |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2236-root-equals-sum-of-children](https://github.com/akshitgawade/LC-Solves/tree/main/2236-root-equals-sum-of-children/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2236-root-equals-sum-of-children](https://github.com/akshitgawade/LC-Solves/tree/main/2236-root-equals-sum-of-children/) | Easy |
 <!---LeetCode Topics End-->
