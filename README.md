@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
 | [1025-divisor-game](https://github.com/akshitgawade/LC-Solves/tree/main/1025-divisor-game/) | Easy |
+| [1688-count-of-matches-in-tournament](https://github.com/akshitgawade/LC-Solves/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/akshitgawade/LC-Solves/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2235-add-two-integers](https://github.com/akshitgawade/LC-Solves/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/akshitgawade/LC-Solves/tree/main/2413-smallest-even-multiple/) | Easy |
@@ -50,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/akshitgawade/LC-Solves/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1929-concatenation-of-array](https://github.com/akshitgawade/LC-Solves/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akshitgawade/LC-Solves/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Prefix Sum
