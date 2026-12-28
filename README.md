@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2469-convert-the-temperature](https://github.com/akshitgawade/LC-Solves/tree/main/2469-convert-the-temperature/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/akshitgawade/LC-Solves/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshitgawade/LC-Solves/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3783-mirror-distance-of-an-integer](https://github.com/akshitgawade/LC-Solves/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
