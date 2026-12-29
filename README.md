@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/akshitgawade/LC-Solves/tree/main/0292-nim-game/) | Easy |
 | [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
 | [1025-divisor-game](https://github.com/akshitgawade/LC-Solves/tree/main/1025-divisor-game/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/akshitgawade/LC-Solves/tree/main/1688-count-of-matches-in-tournament/) | Easy |
@@ -77,10 +78,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/akshitgawade/LC-Solves/tree/main/0292-nim-game/) | Easy |
 | [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/akshitgawade/LC-Solves/tree/main/0292-nim-game/) | Easy |
 | [0877-stone-game](https://github.com/akshitgawade/LC-Solves/tree/main/0877-stone-game/) | Medium |
 | [1025-divisor-game](https://github.com/akshitgawade/LC-Solves/tree/main/1025-divisor-game/) | Easy |
 ## Zero-Sum Game
@@ -90,10 +93,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/akshitgawade/LC-Solves/tree/main/0292-nim-game/) | Easy |
 | [1025-divisor-game](https://github.com/akshitgawade/LC-Solves/tree/main/1025-divisor-game/) | Easy |
 ## Impartial Game
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/akshitgawade/LC-Solves/tree/main/0292-nim-game/) | Easy |
 | [1025-divisor-game](https://github.com/akshitgawade/LC-Solves/tree/main/1025-divisor-game/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
@@ -103,4 +108,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2236-root-equals-sum-of-children](https://github.com/akshitgawade/LC-Solves/tree/main/2236-root-equals-sum-of-children/) | Easy |
+## Nim Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/akshitgawade/LC-Solves/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
